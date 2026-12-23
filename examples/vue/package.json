@@ -12,7 +12,7 @@
   "dependencies": {
     "@hyperbind-lib/core": "workspace:*",
     "@hyperbind-lib/vue": "workspace:*",
-    "vue": "^3.4.0",
+    "vue": "^3.5.48",
     "vue-router": "^4.3.0"
   },
   "devDependencies": {
