@@ -11,6 +11,6 @@
     "@hyperbind-lib/core": "workspace:*"
   },
   "devDependencies": {
-    "serve": "^14.2.0"
+    "serve": "^14.2.8"
   }
 }
