@@ -34,7 +34,7 @@
     "vue-eslint-parser": "^9.4.3"
   },
   "volta": {
-    "node": "20.18.0",
+    "node": "22.20.0",
     "pnpm": "10.0.0"
   },
   "pnpm": {
