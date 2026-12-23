@@ -82,7 +82,18 @@
       "baseline-browser-mapping": "^2.11.46",
       "semver@6": "6.3.2",
       "semver@7": "7.8.6",
-      "terser": "^5.51.4"
+      "terser": "^5.51.4",
+      "@babel/core": "^7.29.21",
+      "vue": "^3.5.48",
+      "@vue/compiler-core": "^3.5.48",
+      "@vue/compiler-dom": "^3.5.48",
+      "@vue/compiler-sfc": "^3.5.48",
+      "@vue/compiler-ssr": "^3.5.48",
+      "@vue/reactivity": "^3.5.48",
+      "@vue/runtime-core": "^3.5.48",
+      "@vue/runtime-dom": "^3.5.48",
+      "@vue/server-renderer": "^3.5.48",
+      "@vue/shared": "^3.5.48"
     }
   }
 }
